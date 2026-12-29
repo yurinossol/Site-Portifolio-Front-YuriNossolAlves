@@ -424,7 +424,7 @@ footer p{font-family:'JetBrains Mono',monospace;font-size:.7rem;color:var(--mute
   </div>
 </footer>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script>
 const bars = document.querySelectorAll('.bar-fill');
 const skillObs = new IntersectionObserver((entries) => {
   entries.forEach(e => {
@@ -444,5 +444,6 @@ window.addEventListener('scroll',()=>{
   sections.forEach(s=>{ if(window.scrollY>=s.offsetTop-200) cur=s.id; });
   navLinks.forEach(a=>{ a.style.color=a.getAttribute('href')==='#'+cur?'var(--accent)':''; });
 });
-
-document.getElementById('sbtn').addEventLis
+</script>
+</body>
+</html>
